@@ -1,4 +1,6 @@
 # carrier
 
-This Repository is keyno63's carrier discriptions.
+This repository documents keyno63's professional career.
+
+## Overview
 
